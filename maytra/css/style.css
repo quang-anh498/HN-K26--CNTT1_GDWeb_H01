@@ -291,3 +291,39 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+html,
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.card {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .card {
+    flex: 0 0 31%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex: 0 0 23%;
+  }
+}
